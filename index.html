@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff8f0">
+    <meta name="description" content="BLOOM Café — coffee dates, sweet escapes, and little moments worth remembering.">
+    <title>BLOOM Café | A Little Taste of Happiness</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="assets/bloom-cafe-interior.webp">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js-ready');</script>
+</head>
+<body class="home-page" data-page="home">
+
+    <div class="page-transition" aria-hidden="true"><span>BLOOM ✿</span></div>
+
+    <!-- First-visit welcome screen -->
+    <section class="intro-screen" id="introScreen" aria-label="Welcome to BLOOM" data-i18n-aria="welcomeLabel">
+        <div class="intro-screen-petals" aria-hidden="true">
+            <span>✿</span><span>✳</span><span>❀</span><span>✿</span><span>❀</span>
+        </div>
+        <div class="intro-screen-content">
+            <div class="intro-screen-mark">✿</div>
+            <a class="logo intro-logo" href="#home">BLOOM<span>✿</span></a>
+            <p class="intro-screen-subtitle" data-i18n="splashTag">A LITTLE PLACE TO FEEL GOOD</p>
+            <p class="intro-screen-copy" data-i18n="splashCopy">Coffee, flowers, sweet moments — all in one lovely place.</p>
+            <button class="primary-btn intro-enter" id="enterSiteBtn" type="button">
+                <span data-i18n="enterBloom">STEP INTO BLOOM</span><span aria-hidden="true">↗</span>
+            </button>
+        </div>
+        <span class="intro-screen-bottom" data-i18n="splashBottom">MADE WITH LOVE, ALWAYS</span>
+    </section>
+
+    <div class="announcement">
+        <span class="announcement-flower" aria-hidden="true">✿</span>
+        <span data-i18n="announcement">A LITTLE HAPPINESS IN EVERY CUP</span>
+        <span class="announcement-dot" aria-hidden="true">✳</span>
+        <span data-i18n="announcementSecond">FRESHLY MADE, WITH LOVE</span>
+        <span class="announcement-flower" aria-hidden="true">✿</span>
+    </div>
+
+    <header class="navbar" id="siteHeader">
+        <a class="logo" href="#home" aria-label="BLOOM Café home" data-i18n-aria="brandHomeLabel">BLOOM<span>✿</span></a>
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+            <a href="#home" class="active" data-i18n="navHome">Home</a>
+            <a href="menu.html" data-transition data-i18n="navMenu">Our Menu</a>
+            <a href="#about" data-i18n="navAbout">About Us</a>
+            <a href="#contact" data-i18n="navContact">Contact</a>
+            <a href="#location" data-i18n="navLocation">Location</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="lang-btn" id="langBtn" type="button" aria-label="Change language">عربي</button>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" data-i18n-aria="navOpen" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero section-pattern" id="home">
+            <div class="ambient-petals" aria-hidden="true">
+                <span class="petal petal-one">✿</span>
+                <span class="petal petal-two">✳</span>
+                <span class="petal petal-three">❀</span>
+                <span class="petal petal-four">✿</span>
+                <span class="petal petal-five">✳</span>
+                <span class="petal petal-six">❀</span>
+            </div>
+            <div class="hero-content">
+                <div class="hero-eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">YOUR NEW HAPPY PLACE</span><span class="eyebrow-flower">✿</span></div>
+                <h1>
+                    <span data-i18n="heroLineOne">Good days</span><br>
+                    <span data-i18n="heroLineTwo">start with</span><br>
+                    <em data-i18n="heroAccent">good taste.</em>
+                </h1>
+                <p class="hero-description" data-i18n="heroDescription">Coffee dates, sweet escapes and little moments worth remembering. Welcome to your happy place.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="primary-btn" data-transition><span data-i18n="exploreMenu">EXPLORE OUR MENU</span><span aria-hidden="true">↗</span></a>
+                    <a href="#about" class="text-link"><span data-i18n="discoverUs">Get to know us</span><span aria-hidden="true">→</span></a>
+                </div>
+                <div class="hero-note"><span class="hero-note-flower">✿</span><span data-i18n="heroNote">FRESHLY BREWED. ALWAYS BLOOMING.</span></div>
+            </div>
+
+            <div class="hero-visual reveal-on-scroll">
+                <div class="hero-image-frame">
+                    <img class="hero-image" src="assets/bloom-cafe-interior.webp" alt="Warm, flower-filled BLOOM café interior with a steaming latte and desserts" data-i18n-alt="heroImageAlt" fetchpriority="high">
+                    <div class="hero-image-shade"></div>
+                    <div class="hero-image-caption"><span data-i18n="photoCaption">YOUR LITTLE CORNER OF HAPPINESS</span><span>✿</span></div>
+                </div>
+                <div class="hero-sticker"><span data-i18n="stickerMade">MADE</span><strong data-i18n="stickerWith">WITH</strong><span>LOVE ♡</span></div>
+                <div class="floating-flower flower-a" aria-hidden="true">✿</div>
+                <div class="floating-flower flower-b" aria-hidden="true">✳</div>
+                <div class="steam-cup" aria-hidden="true">
+                    <span class="steam-line steam-line-one"></span>
+                    <span class="steam-line steam-line-two"></span>
+                    <span class="steam-line steam-line-three"></span>
+                    <span class="steam-cup-icon">☕</span>
+                </div>
+            </div>
+            <div class="hero-bottom-note"><span>01</span><span class="hero-bottom-rule"></span><span data-i18n="heroBottom">A MOMENT TO YOURSELF</span></div>
+        </section>
+
+        <!-- MARQUEE -->
+        <section class="marquee-section" aria-label="BLOOM favourites">
+            <div class="marquee-track">
+                <span data-i18n="marqueeCoffee">GOOD COFFEE</span><i>✿</i><span data-i18n="marqueeBakes">FRESH BAKES</span><i>✿</i><span data-i18n="marqueeSweet">SWEET MOMENTS</span><i>✿</i><span data-i18n="marqueeHappy">HAPPY HEARTS</span><i>✿</i>
+                <span data-i18n="marqueeCoffee">GOOD COFFEE</span><i>✿</i><span data-i18n="marqueeBakes">FRESH BAKES</span><i>✿</i><span data-i18n="marqueeSweet">SWEET MOMENTS</span><i>✿</i><span data-i18n="marqueeHappy">HAPPY HEARTS</span><i>✿</i>
+            </div>
+        </section>
+
+        <!-- INTRO -->
+        <section class="intro-section section-pattern reveal-on-scroll" id="about">
+            <span class="section-kicker" data-i18n="introKicker">A LITTLE INTRODUCTION</span>
+            <h2><span data-i18n="introLineOne">Not just a café.</span><br><em data-i18n="introAccent">It's a little feeling.</em></h2>
+            <p data-i18n="introDescription">A place to slow down, catch up, treat yourself and make ordinary days feel extraordinary. That's the BLOOM kind of happiness.</p>
+            <span class="intro-flower intro-flower-one" aria-hidden="true">✿</span>
+            <span class="intro-flower intro-flower-two" aria-hidden="true">✳</span>
+            <div class="intro-deco-line" aria-hidden="true"></div>
+        </section>
+
+        <!-- FEATURED MENU -->
+        <section class="menu-section" id="menuPreview">
+            <div class="section-topline"><span data-i18n="menuTopline">01 — THE GOOD STUFF</span><span class="topline-right"><span data-i18n="menuToplineRight">MADE TO MAKE YOU SMILE</span><span>✿</span></span></div>
+            <div class="section-heading menu-heading reveal-on-scroll">
+                <div><span class="section-kicker" data-i18n="menuKicker">A LITTLE SOMETHING DELICIOUS</span><h2><span data-i18n="menuHeadingOne">A menu full of</span> <em data-i18n="menuHeadingAccent">love.</em></h2></div>
+                <p data-i18n="menuDescription">From your morning pick-me-up to your afternoon sweet treat, there's always something worth falling for.</p>
+            </div>
+            <div class="product-grid home-product-grid">
+                <article class="product-card reveal-on-scroll" data-product-id="iced-latte">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85" alt="Iced latte" data-i18n-alt="itemIcedLatte" loading="lazy"><span class="product-badge" data-i18n="badgeBestseller">BEST SELLER</span><button class="favorite-btn" type="button" data-favorite-id="iced-latte" aria-label="Add Iced Latte to favourites"><span aria-hidden="true">♡</span></button></div>
+                    <div class="product-info"><span class="product-category" data-i18n="categoryCold">COLD COFFEE</span><h3 data-i18n="itemIcedLatte">Iced Latte</h3><p data-i18n="descIcedLatte">Espresso, silky milk and a little everyday magic.</p><div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div></div>
+                </article>
+                <article class="product-card reveal-on-scroll" data-product-id="cappuccino">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=900&q=85" alt="Cappuccino with latte art" data-i18n-alt="itemCappuccino" loading="lazy"><span class="product-badge" data-i18n="badgeClassic">THE CLASSIC</span><button class="favorite-btn" type="button" data-favorite-id="cappuccino" aria-label="Add Cappuccino to favourites"><span aria-hidden="true">♡</span></button></div>
+                    <div class="product-info"><span class="product-category" data-i18n="categoryHot">HOT COFFEE</span><h3 data-i18n="itemCappuccino">Cappuccino</h3><p data-i18n="descCappuccino">Rich espresso under a cloud of soft milk foam.</p><div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div></div>
+                </article>
+                <article class="product-card reveal-on-scroll" data-product-id="chocolate-cake">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&q=85" alt="Rich chocolate layer cake" data-i18n-alt="itemChocolateCake" loading="lazy"><span class="product-badge" data-i18n="badgeSweet">A LITTLE INDULGENCE</span><button class="favorite-btn" type="button" data-favorite-id="chocolate-cake" aria-label="Add Chocolate Cake to favourites"><span aria-hidden="true">♡</span></button></div>
+                    <div class="product-info"><span class="product-category" data-i18n="categoryDessert">DESSERTS</span><h3 data-i18n="itemChocolateCake">Chocolate Cake</h3><p data-i18n="descChocolateCake">Deep chocolate layers made for your sweetest mood.</p><div class="product-card-foot"><span data-i18n="madeWithLove">MADE WITH LOVE</span><span>✿</span></div></div>
+                </article>
+                <article class="product-card reveal-on-scroll" data-product-id="lotus-cheesecake">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=900&q=85" alt="Creamy cheesecake" data-i18n-alt="itemCheesecake" loading="lazy"><span class="product-badge" data-i18n="badgeSweet">A LITTLE INDULGENCE</span><button class="favorite-btn" type="button" data-favorite-id="lotus-cheesecake" aria-label="Add Lotus Cheesecake to favourites"><span aria-hidden="true">♡</span></button></div>
+                    <div class="product-info"><span class="product-category" data-i18n="categoryDessert">DESSERTS</span><h3 data-i18n="itemCheesecake">Lotus Cheesecake</h3><p data-i18n="descCheesecake">Velvety cheesecake with a buttery biscuit crunch.</p><div class="product-card-foot"><span data-i18n="madeWithLove">MADE WITH LOVE</span><span>✿</span></div></div>
+                </article>
+                <article class="product-card reveal-on-scroll" data-product-id="croissant">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900&q=85" alt="Fresh butter croissants" data-i18n-alt="itemCroissant" loading="lazy"><span class="product-badge" data-i18n="badgeOven">FRESH FROM THE OVEN</span><button class="favorite-btn" type="button" data-favorite-id="croissant" aria-label="Add Butter Croissant to favourites"><span aria-hidden="true">♡</span></button></div>
+                    <div class="product-info"><span class="product-category" data-i18n="categoryBakery">BAKERY</span><h3 data-i18n="itemCroissant">Butter Croissant</h3><p data-i18n="descCroissant">Golden, flaky layers with a buttery heart.</p><div class="product-card-foot"><span data-i18n="bakedFresh">BAKED FRESH</span><span>✿</span></div></div>
+                </article>
+                <article class="product-card reveal-on-scroll" data-product-id="avocado-toast">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900&q=85" alt="Avocado toast" data-i18n-alt="itemAvocadoToast" loading="lazy"><span class="product-badge" data-i18n="badgeFresh">FRESH & LOVELY</span><button class="favorite-btn" type="button" data-favorite-id="avocado-toast" aria-label="Add Avocado Toast to favourites"><span aria-hidden="true">♡</span></button></div>
+                    <div class="product-info"><span class="product-category" data-i18n="categoryFood">FROM OUR KITCHEN</span><h3 data-i18n="itemAvocadoToast">Avocado Toast</h3><p data-i18n="descAvocadoToast">Creamy avocado, fresh herbs and crisp sourdough.</p><div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div></div>
+                </article>
+            </div>
+            <div class="full-menu-cta"><span class="cta-flower-small" aria-hidden="true">✿</span><p data-i18n="fullMenuPrompt">There's so much more waiting for you.</p><a class="primary-btn menu-page-link" href="menu.html" data-transition><span data-i18n="viewFullMenu">VIEW THE FULL MENU</span><span aria-hidden="true">↗</span></a></div>
+        </section>
+
+        <!-- ABOUT / ATMOSPHERE -->
+        <section class="about-story-section section-pattern">
+            <div class="about-photo-stack reveal-on-scroll">
+                <div class="about-photo-main"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1100&q=85" alt="Beautiful welcoming café interior" data-i18n-alt="aboutImageAlt" loading="lazy"></div>
+                <div class="about-photo-small"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=85" alt="Freshly prepared coffee" data-i18n-alt="coffeeImageAlt" loading="lazy"></div>
+                <span class="about-photo-stamp" data-i18n-html="aboutStamp">A PLACE<br>TO BLOOM ✿</span>
+            </div>
+            <div class="about-story-copy reveal-on-scroll">
+                <span class="section-kicker" data-i18n="aboutKicker">02 — OUR LITTLE WORLD</span>
+                <h2 data-i18n="aboutHeading">We believe in the magic of little things.</h2>
+                <p data-i18n="aboutParagraphOne">At BLOOM, a great cup of coffee can change your day, a lovely dessert can make you smile, and the right atmosphere can turn a simple visit into a beautiful memory.</p>
+                <p data-i18n="aboutParagraphTwo">Every detail is chosen with care. Every visit is a little chance to pause, breathe and bloom.</p>
+                <a href="#contact" class="text-link"><span data-i18n="comeSayHello">COME SAY HELLO</span><span aria-hidden="true">↗</span></a>
+                <div class="about-signature" data-i18n="aboutSignature">See you at BLOOM ♡</div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="experience-section">
+            <div class="experience-heading reveal-on-scroll"><span class="section-kicker" data-i18n="experienceKicker">THE BLOOM EXPERIENCE</span><h2><span data-i18n="experienceHeadingOne">Little things.</span> <em data-i18n="experienceHeadingAccent">Big joy.</em></h2></div>
+            <div class="experience-grid">
+                <article class="experience-item reveal-on-scroll"><span class="experience-number">01</span><div class="experience-icon">☕</div><h3 data-i18n="experienceCoffeeTitle">Good Coffee</h3><p data-i18n="experienceCoffeeText">Made fresh, just the way you love it.</p></article>
+                <article class="experience-item reveal-on-scroll"><span class="experience-number">02</span><div class="experience-icon">🥐</div><h3 data-i18n="experienceBakesTitle">Fresh Bakes</h3><p data-i18n="experienceBakesText">Golden, warm and made to be enjoyed.</p></article>
+                <article class="experience-item reveal-on-scroll"><span class="experience-number">03</span><div class="experience-icon">✿</div><h3 data-i18n="experienceMoodTitle">A Lovely Mood</h3><p data-i18n="experienceMoodText">A warm little place to make lovely memories.</p></article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section" id="contact">
+            <div class="contact-heading reveal-on-scroll"><span class="section-kicker" data-i18n="contactKicker">03 — SAY HELLO</span><h2><span data-i18n="contactHeadingOne">We'd love to</span><br><em data-i18n="contactHeadingAccent">hear from you.</em></h2><p data-i18n="contactDescription">Have a question or just want to say hello? We would be so happy to hear from you.</p></div>
+            <div class="contact-cards">
+                <a class="contact-card reveal-on-scroll" href="mailto:hello@bloomcafe.com"><span class="contact-card-icon">✉</span><span class="contact-card-label" data-i18n="contactEmailLabel">DROP A LINE</span><h3 data-i18n="contactEmailTitle">Email Us</h3><p>hello@bloomcafe.com</p><span class="contact-card-arrow">↗</span></a>
+                <a class="contact-card reveal-on-scroll" href="tel:+201000000000"><span class="contact-card-icon">☎</span><span class="contact-card-label" data-i18n="contactPhoneLabel">GIVE US A CALL</span><h3 data-i18n="contactPhoneTitle">Say Hello</h3><p>+20 100 000 0000</p><span class="contact-card-arrow">↗</span></a>
+                <div class="contact-card reveal-on-scroll"><span class="contact-card-icon">◷</span><span class="contact-card-label" data-i18n="contactHoursLabel">WHEN TO VISIT</span><h3 data-i18n="contactHoursTitle">Opening Hours</h3><p data-i18n="contactHoursText">Every day · 10 AM – 12 AM</p></div>
+            </div>
+        </section>
+
+        <!-- LOCATION -->
+        <section class="location-section" id="location">
+            <div class="location-copy reveal-on-scroll"><span class="section-kicker" data-i18n="locationKicker">04 — COME FIND US</span><h2><span data-i18n="locationHeadingOne">Your happy place</span><br><em data-i18n="locationHeadingAccent">is waiting.</em></h2><p data-i18n="locationDescription">Come in, get comfortable and enjoy your moment. We can't wait to welcome you to BLOOM.</p><div class="location-address"><span class="location-pin">✿</span><div><strong data-i18n="addressLabel">OUR LOCATION</strong><p data-i18n="addressPlaceholder">Add your café address here</p></div></div></div>
+            <div class="location-art reveal-on-scroll" aria-label="A decorative illustration of the BLOOM café location" data-i18n-aria="locationArtLabel">
+                <div class="location-art-orbit orbit-one"></div><div class="location-art-orbit orbit-two"></div><div class="location-art-flower">✿</div><div class="location-art-pin">⌖</div><div class="location-art-logo">BLOOM<span>✿</span></div><p data-i18n="locationArtCaption">A LITTLE PLACE FULL OF HAPPINESS</p><span class="location-leaf leaf-one">❧</span><span class="location-leaf leaf-two">❧</span>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final-cta section-pattern"><span class="section-kicker" data-i18n="finalKicker">ONE LAST LITTLE THING...</span><h2><span data-i18n="finalHeadingOne">Make room for</span><br><em data-i18n="finalHeadingAccent">a little happiness.</em></h2><a href="menu.html" class="primary-btn" data-transition><span data-i18n="finalButton">FIND YOUR FAVOURITE</span><span aria-hidden="true">↗</span></a><span class="final-flower flower-left" aria-hidden="true">✿</span><span class="final-flower flower-right" aria-hidden="true">✳</span></section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><a class="logo" href="#home">BLOOM<span>✿</span></a><p data-i18n-html="footerDescription">Good coffee. Sweet moments.<br>Beautiful little memories.</p><span class="footer-love" data-i18n="footerMade">Made with ♡</span></div>
+            <div class="footer-links"><h3 data-i18n="footerExplore">EXPLORE</h3><a href="#home" data-i18n="navHome">Home</a><a href="menu.html" data-transition data-i18n="navMenu">Our Menu</a><a href="#about" data-i18n="navAbout">About Us</a><a href="#contact" data-i18n="navContact">Contact</a><a href="#location" data-i18n="navLocation">Location</a></div>
+            <div class="footer-contact"><h3 data-i18n="footerSayHello">SAY HELLO</h3><a href="mailto:hello@bloomcafe.com">hello@bloomcafe.com</a><a href="tel:+201000000000">+20 100 000 0000</a><p data-i18n="footerAddress">Your café address here</p></div>
+            <div class="footer-social"><h3 data-i18n="footerFollow">FOLLOW THE GOODNESS</h3><a href="#contact">Instagram ↗</a><a href="#contact">Facebook ↗</a></div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 BLOOM CAFÉ</span><span data-i18n="footerBottom">MADE FOR THE LOVE OF GOOD THINGS ✿</span></div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

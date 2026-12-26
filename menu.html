@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff8f0">
+    <meta name="description" content="Explore the BLOOM Café menu — warm coffee, cool drinks, fresh bakes, desserts and delicious bites.">
+    <title>Our Menu | BLOOM Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js-ready');</script>
+</head>
+<body class="menu-page" data-page="menu">
+    <div class="page-transition" aria-hidden="true"><span>BLOOM ✿</span></div>
+    <div class="announcement"><span class="announcement-flower" aria-hidden="true">✿</span><span data-i18n="announcement">A LITTLE HAPPINESS IN EVERY CUP</span><span class="announcement-dot" aria-hidden="true">✳</span><span data-i18n="announcementSecond">FRESHLY MADE, WITH LOVE</span><span class="announcement-flower" aria-hidden="true">✿</span></div>
+
+    <header class="navbar" id="siteHeader">
+        <a class="logo" href="index.html#home" data-transition aria-label="BLOOM Café home" data-i18n-aria="brandHomeLabel">BLOOM<span>✿</span></a>
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+            <a href="index.html#home" data-transition data-i18n="navHome">Home</a>
+            <a href="menu.html" class="active" data-i18n="navMenu">Our Menu</a>
+            <a href="index.html#about" data-transition data-i18n="navAbout">About Us</a>
+            <a href="index.html#contact" data-transition data-i18n="navContact">Contact</a>
+            <a href="index.html#location" data-transition data-i18n="navLocation">Location</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="lang-btn" id="langBtn" type="button" aria-label="Change language">عربي</button>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" data-i18n-aria="navOpen" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-hero section-pattern">
+            <div class="menu-hero-petals" aria-hidden="true"><span>✿</span><span>✳</span><span>❀</span><span>✿</span></div>
+            <div class="menu-hero-copy reveal-on-scroll">
+                <span class="section-kicker" data-i18n="menuPageKicker">A LITTLE SOMETHING FOR EVERY MOOD</span>
+                <h1><span data-i18n="menuPageHeadingOne">Made with love.</span><br><em data-i18n="menuPageHeadingAccent">Picked by you.</em></h1>
+                <p data-i18n="menuPageDescription">Find your new favourite sip, a sweet little treat, or something lovely from our kitchen.</p>
+                <a href="#fullMenu" class="text-link"><span data-i18n="browseMenu">BROWSE THE MENU</span><span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="menu-hero-art reveal-on-scroll">
+                <div class="menu-hero-image"><img src="assets/bloom-cafe-interior.webp" alt="The warm and welcoming BLOOM café" data-i18n-alt="heroImageAlt" loading="eager"></div>
+                <div class="menu-hero-stamp"><span data-i18n="stampFresh">FRESH</span><strong>✿</strong><span data-i18n="stampDaily">DAILY</span></div>
+                <div class="menu-hero-sparkle sparkle-one">✳</div><div class="menu-hero-sparkle sparkle-two">✿</div>
+            </div>
+        </section>
+
+        <section class="full-menu-section" id="fullMenu">
+            <div class="section-topline"><span data-i18n="fullMenuTopline">THE BLOOM MENU</span><span class="topline-right"><span data-i18n="fullMenuToplineRight">SOMETHING GOOD IS WAITING</span><span>✿</span></span></div>
+            <div class="section-heading menu-heading reveal-on-scroll">
+                <div><span class="section-kicker" data-i18n="fullMenuKicker">MADE FRESH, JUST FOR YOU</span><h2><span data-i18n="fullMenuHeadingOne">A little bit of</span> <em data-i18n="fullMenuHeadingAccent">everything.</em></h2></div>
+                <p data-i18n="fullMenuDescription">Take your time, explore all the lovely things, and find the treat that feels just right.</p>
+            </div>
+
+            <div class="menu-filters" role="group" aria-label="Filter menu" data-i18n-aria="filterMenuLabel">
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">Everything</button>
+                <button class="filter-btn" type="button" data-filter="hot" aria-pressed="false" data-i18n="filterHot">Hot Coffee</button>
+                <button class="filter-btn" type="button" data-filter="cold" aria-pressed="false" data-i18n="filterCold">Cold Drinks</button>
+                <button class="filter-btn" type="button" data-filter="dessert" aria-pressed="false" data-i18n="filterDesserts">Desserts</button>
+                <button class="filter-btn" type="button" data-filter="food" aria-pressed="false" data-i18n="filterFood">Food & Bakery</button>
+                <button class="filter-btn favorites-filter" type="button" data-filter="favorites" aria-pressed="false"><span aria-hidden="true">♡</span> <span data-i18n="filterFavorites">My Favourites</span></button>
+            </div>
+
+            <div class="product-grid menu-product-grid" id="menuGrid">
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="espresso" data-category="hot">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=900&q=85" alt="Espresso" data-i18n-alt="itemEspresso" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeClassic">THE LITTLE WAKE-UP</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="espresso" aria-label="Add Espresso to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryHot">HOT COFFEE</span>
+                        <h3 data-i18n="itemEspresso">Espresso</h3>
+                        <p data-i18n="descEspresso">A short, bold shot with a beautiful crema.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="cappuccino" data-category="hot">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=900&q=85" alt="Cappuccino" data-i18n-alt="itemCappuccino" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeClassic">THE CLASSIC</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="cappuccino" aria-label="Add Cappuccino to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryHot">HOT COFFEE</span>
+                        <h3 data-i18n="itemCappuccino">Cappuccino</h3>
+                        <p data-i18n="descCappuccino">Rich espresso under a cloud of soft milk foam.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="flat-white" data-category="hot">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85" alt="Flat White" data-i18n-alt="itemFlatWhite" loading="lazy">
+                        <span class="product-badge" data-i18n="badgePopular">BARISTA FAVOURITE</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="flat-white" aria-label="Add Flat White to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryHot">HOT COFFEE</span>
+                        <h3 data-i18n="itemFlatWhite">Flat White</h3>
+                        <p data-i18n="descFlatWhite">Smooth espresso blended with silky microfoam.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="caramel-latte" data-category="hot">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=900&q=85" alt="Caramel Latte" data-i18n-alt="itemCaramelLatte" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeSweet">A SWEET SIP</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="caramel-latte" aria-label="Add Caramel Latte to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryHot">HOT COFFEE</span>
+                        <h3 data-i18n="itemCaramelLatte">Caramel Latte</h3>
+                        <p data-i18n="descCaramelLatte">Espresso, warm milk and a swirl of caramel.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="mocha" data-category="hot">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=900&q=85" alt="Classic Mocha" data-i18n-alt="itemMocha" loading="lazy">
+                        <span class="product-badge" data-i18n="badgePopular">CHOCO-LOVER PICK</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="mocha" aria-label="Add Classic Mocha to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryHot">HOT COFFEE</span>
+                        <h3 data-i18n="itemMocha">Classic Mocha</h3>
+                        <p data-i18n="descMocha">Coffee and chocolate in one cosy cup.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="hot-chocolate" data-category="hot">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1542990253-0b8be6b95a75?w=900&q=85" alt="Hot Chocolate" data-i18n-alt="itemHotChocolate" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeClassic">COMFORT IN A CUP</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="hot-chocolate" aria-label="Add Hot Chocolate to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryHot">HOT COFFEE</span>
+                        <h3 data-i18n="itemHotChocolate">Hot Chocolate</h3>
+                        <p data-i18n="descHotChocolate">Velvety chocolate topped with soft foam.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="iced-latte" data-category="cold">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=900&q=85" alt="Iced Latte" data-i18n-alt="itemIcedLatte" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeBestseller">BEST SELLER</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="iced-latte" aria-label="Add Iced Latte to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryCold">COLD DRINKS</span>
+                        <h3 data-i18n="itemIcedLatte">Iced Latte</h3>
+                        <p data-i18n="descIcedLatte">Espresso, silky milk and a little everyday magic.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="iced-americano" data-category="cold">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85" alt="Iced Americano" data-i18n-alt="itemIcedAmericano" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeClassic">COOL & BOLD</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="iced-americano" aria-label="Add Iced Americano to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryCold">COLD DRINKS</span>
+                        <h3 data-i18n="itemIcedAmericano">Iced Americano</h3>
+                        <p data-i18n="descIcedAmericano">A refreshing espresso over ice, bright and bold.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="cold-brew" data-category="cold">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=900&q=85" alt="Slow Cold Brew" data-i18n-alt="itemColdBrew" loading="lazy">
+                        <span class="product-badge" data-i18n="badgePopular">SLOW & SMOOTH</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="cold-brew" aria-label="Add Slow Cold Brew to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryCold">COLD DRINKS</span>
+                        <h3 data-i18n="itemColdBrew">Slow Cold Brew</h3>
+                        <p data-i18n="descColdBrew">Slow-steeped coffee with a naturally smooth finish.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="iced-matcha" data-category="cold">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=900&q=85" alt="Iced Matcha Latte" data-i18n-alt="itemIcedMatcha" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeFresh">GREEN GOODNESS</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="iced-matcha" aria-label="Add Iced Matcha Latte to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryCold">COLD DRINKS</span>
+                        <h3 data-i18n="itemIcedMatcha">Iced Matcha Latte</h3>
+                        <p data-i18n="descIcedMatcha">Earthy matcha and chilled milk over ice.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="strawberry-cooler" data-category="cold">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=900&q=85" alt="Strawberry Cooler" data-i18n-alt="itemStrawberryCooler" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeFresh">FRUITY FAVOURITE</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="strawberry-cooler" aria-label="Add Strawberry Cooler to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryCold">COLD DRINKS</span>
+                        <h3 data-i18n="itemStrawberryCooler">Strawberry Cooler</h3>
+                        <p data-i18n="descStrawberryCooler">A fruity, sparkling little afternoon escape.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="lemon-mint" data-category="cold">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?w=900&q=85" alt="Lemon Mint" data-i18n-alt="itemLemonMint" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeFresh">SUPER REFRESHING</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="lemon-mint" aria-label="Add Lemon Mint to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryCold">COLD DRINKS</span>
+                        <h3 data-i18n="itemLemonMint">Lemon Mint</h3>
+                        <p data-i18n="descLemonMint">Fresh lemon, cool mint and a bright citrus finish.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="chocolate-cake" data-category="dessert">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&q=85" alt="Chocolate Cake" data-i18n-alt="itemChocolateCake" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeSweet">A LITTLE INDULGENCE</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="chocolate-cake" aria-label="Add Chocolate Cake to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryDessert">DESSERTS</span>
+                        <h3 data-i18n="itemChocolateCake">Chocolate Cake</h3>
+                        <p data-i18n="descChocolateCake">Deep chocolate layers made for your sweetest mood.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="lotus-cheesecake" data-category="dessert">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=900&q=85" alt="Lotus Cheesecake" data-i18n-alt="itemCheesecake" loading="lazy">
+                        <span class="product-badge" data-i18n="badgePopular">GUEST FAVOURITE</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="lotus-cheesecake" aria-label="Add Lotus Cheesecake to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryDessert">DESSERTS</span>
+                        <h3 data-i18n="itemCheesecake">Lotus Cheesecake</h3>
+                        <p data-i18n="descCheesecake">Velvety cheesecake with a buttery biscuit crunch.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="brownie" data-category="dessert">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=900&q=85" alt="Fudgy Brownie" data-i18n-alt="itemBrownie" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeSweet">CHOCOLATE HEAVEN</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="brownie" aria-label="Add Fudgy Brownie to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryDessert">DESSERTS</span>
+                        <h3 data-i18n="itemBrownie">Fudgy Brownie</h3>
+                        <p data-i18n="descBrownie">A rich, soft-centred chocolate square.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="cinnamon-roll" data-category="dessert">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=900&q=85" alt="Cinnamon Roll" data-i18n-alt="itemCinnamonRoll" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeOven">FRESH FROM THE OVEN</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="cinnamon-roll" aria-label="Add Cinnamon Roll to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryDessert">DESSERTS</span>
+                        <h3 data-i18n="itemCinnamonRoll">Cinnamon Roll</h3>
+                        <p data-i18n="descCinnamonRoll">Soft swirls of cinnamon with a sweet glaze.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="berry-pancakes" data-category="food">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=900&q=85" alt="Berry Pancakes" data-i18n-alt="itemPancakes" loading="lazy">
+                        <span class="product-badge" data-i18n="badgePopular">BRUNCH MOMENT</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="berry-pancakes" aria-label="Add Berry Pancakes to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryFood">FROM OUR KITCHEN</span>
+                        <h3 data-i18n="itemPancakes">Berry Pancakes</h3>
+                        <p data-i18n="descPancakes">Fluffy pancakes with berries and a little sweetness.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="croissant" data-category="food">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900&q=85" alt="Butter Croissant" data-i18n-alt="itemCroissant" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeOven">BAKED FRESH</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="croissant" aria-label="Add Butter Croissant to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryBakery">BAKERY</span>
+                        <h3 data-i18n="itemCroissant">Butter Croissant</h3>
+                        <p data-i18n="descCroissant">Golden, flaky layers with a buttery heart.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="avocado-toast" data-category="food">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900&q=85" alt="Avocado Toast" data-i18n-alt="itemAvocadoToast" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeFresh">FRESH & LOVELY</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="avocado-toast" aria-label="Add Avocado Toast to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryFood">FROM OUR KITCHEN</span>
+                        <h3 data-i18n="itemAvocadoToast">Avocado Toast</h3>
+                        <p data-i18n="descAvocadoToast">Creamy avocado, fresh herbs and crisp sourdough.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="club-sandwich" data-category="food">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=900&q=85" alt="Classic Club Sandwich" data-i18n-alt="itemClubSandwich" loading="lazy">
+                        <span class="product-badge" data-i18n="badgePopular">SAVOURY PICK</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="club-sandwich" aria-label="Add Classic Club Sandwich to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryFood">FROM OUR KITCHEN</span>
+                        <h3 data-i18n="itemClubSandwich">Classic Club Sandwich</h3>
+                        <p data-i18n="descClubSandwich">A café classic layered with fresh, tasty fillings.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="chicken-panini" data-category="food">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=900&q=85" alt="Chicken Pesto Panini" data-i18n-alt="itemChickenPanini" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeFresh">FROM OUR KITCHEN</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="chicken-panini" aria-label="Add Chicken Pesto Panini to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryFood">FROM OUR KITCHEN</span>
+                        <h3 data-i18n="itemChickenPanini">Chicken Pesto Panini</h3>
+                        <p data-i18n="descChickenPanini">Toasted bread, tender chicken and herby pesto.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+                <article class="product-card menu-card reveal-on-scroll" data-product-id="turkey-sandwich" data-category="food">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=900&q=85" alt="Turkey Sandwich" data-i18n-alt="itemTurkeySandwich" loading="lazy">
+                        <span class="product-badge" data-i18n="badgeClassic">EASY FAVOURITE</span>
+                        <button class="favorite-btn" type="button" data-favorite-id="turkey-sandwich" aria-label="Add Turkey Sandwich to favourites"><span aria-hidden="true">♡</span></button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category" data-i18n="categoryFood">FROM OUR KITCHEN</span>
+                        <h3 data-i18n="itemTurkeySandwich">Turkey Sandwich</h3>
+                        <p data-i18n="descTurkeySandwich">A fresh, satisfying sandwich for any time of day.</p>
+                        <div class="product-card-foot"><span data-i18n="madeFresh">MADE FRESH DAILY</span><span>✿</span></div>
+                    </div>
+                </article>
+            </div>
+            <div class="no-favorites" id="noFavorites" hidden>
+                <span class="empty-heart">♡</span>
+                <h3 data-i18n="emptyFavoritesTitle">Your favourites will bloom here.</h3>
+                <p data-i18n="emptyFavoritesText">Tap the little heart on anything you love and it will be saved here.</p>
+            </div>
+            <p class="menu-bottom-note"><span>✿</span><span data-i18n="menuBottomNote">SOMETHING DELICIOUS IS ALWAYS WAITING FOR YOU.</span><span>✿</span></p>
+        </section>
+        <section class="menu-closing-cta"><span aria-hidden="true">✿</span><p data-i18n="menuClosingText">Found something lovely? We can't wait to see you.</p><a href="index.html#contact" class="primary-btn" data-transition><span data-i18n="visitBloom">COME SAY HELLO</span><span aria-hidden="true">↗</span></a></section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand"><a class="logo" href="index.html#home" data-transition>BLOOM<span>✿</span></a><p data-i18n-html="footerDescription">Good coffee. Sweet moments.<br>Beautiful little memories.</p><span class="footer-love" data-i18n="footerMade">Made with ♡</span></div>
+            <div class="footer-links"><h3 data-i18n="footerExplore">EXPLORE</h3><a href="index.html#home" data-transition data-i18n="navHome">Home</a><a href="menu.html" data-i18n="navMenu">Our Menu</a><a href="index.html#about" data-transition data-i18n="navAbout">About Us</a><a href="index.html#contact" data-transition data-i18n="navContact">Contact</a><a href="index.html#location" data-transition data-i18n="navLocation">Location</a></div>
+            <div class="footer-contact"><h3 data-i18n="footerSayHello">SAY HELLO</h3><a href="mailto:hello@bloomcafe.com">hello@bloomcafe.com</a><a href="tel:+201000000000">+20 100 000 0000</a><p data-i18n="footerAddress">Your café address here</p></div>
+            <div class="footer-social"><h3 data-i18n="footerFollow">FOLLOW THE GOODNESS</h3><a href="index.html#contact" data-transition>Instagram ↗</a><a href="index.html#contact" data-transition>Facebook ↗</a></div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 BLOOM CAFÉ</span><span data-i18n="footerBottom">MADE FOR THE LOVE OF GOOD THINGS ✿</span></div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
